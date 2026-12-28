@@ -1,0 +1,6 @@
+{
+  "name": "PowerMenu V5",
+  "description": "Aplikasi Power Menu dengan akses root untuk STB IndiHome V5 (Recovery, Bootloader, Fastboot, dan kustomisasi tema penuh).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

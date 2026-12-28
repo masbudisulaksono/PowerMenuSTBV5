@@ -1,0 +1,112 @@
+<resources>
+    <string name="app_name">PowerMenu V5</string>
+
+    <!-- Main Screen & Navigation -->
+    <string name="subtitle_stb_root">STB IndiHome V5 • Kontrol Root</string>
+    <string name="btn_settings">Pengaturan</string>
+    <string name="btn_back">Kembali</string>
+    <string name="cd_settings_button">Buka pengaturan PowerMenu</string>
+    <string name="cd_back_button">Kembali ke menu daya</string>
+    <string name="cd_refresh_root">Periksa ulang akses root</string>
+    <string name="cd_background_image">Gambar latar belakang kustom</string>
+
+    <!-- Root Status -->
+    <string name="root_status_checking">Cek Root…</string>
+    <string name="root_status_granted">Root Aktif</string>
+    <string name="root_status_denied">Root Ditolak</string>
+    <string name="root_status_unavailable">Non-Root</string>
+    <string name="root_unavailable_banner">Akses root (su) belum terdeteksi di perangkat ini. Perintah daya membutuhkan Magisk/SuperSU aktif pada STB IndiHome V5.</string>
+    <string name="root_denied_banner">Izin root ditolak. Buka Magisk/SuperSU dan izinkan akses untuk PowerMenu V5.</string>
+
+    <!-- Power Actions -->
+    <string name="action_power_off_title">Matikan</string>
+    <string name="action_power_off_desc">Matikan STB sepenuhnya</string>
+    <string name="action_reboot_title">Reboot</string>
+    <string name="action_reboot_desc">Mulai ulang sistem normal</string>
+    <string name="action_recovery_title">Recovery</string>
+    <string name="action_recovery_desc">Masuk ke TWRP / Stock Recovery</string>
+    <string name="action_bootloader_title">Bootloader</string>
+    <string name="action_bootloader_desc">Mulai ulang ke mode Bootloader</string>
+    <string name="action_fastboot_title">Fastboot</string>
+    <string name="action_fastboot_desc">Masuk ke mode Fastboot STB</string>
+    <string name="action_update_title">Update / CE</string>
+    <string name="action_update_desc">Boot Amlogic SD/USB CoreELEC</string>
+    <string name="action_soft_reboot_title">Soft Reboot</string>
+    <string name="action_soft_reboot_desc">Muat ulang layanan Android (Zygote)</string>
+    <string name="action_restart_ui_title">Restart UI</string>
+    <string name="action_restart_ui_desc">Segarkan antarmuka SystemUI</string>
+
+    <!-- Empty State -->
+    <string name="empty_menu_title">Semua Menu Disembunyikan</string>
+    <string name="empty_menu_desc">Atur kembali tombol daya mana yang ingin ditampilkan melalui halaman Pengaturan.</string>
+    <string name="empty_menu_cta">Atur Visibilitas Menu</string>
+
+    <!-- Confirm Dialog -->
+    <string name="dialog_confirm_title">Konfirmasi %1$s</string>
+    <string name="dialog_confirm_message">STB IndiHome V5 akan menjalankan perintah root berikut:</string>
+    <string name="dialog_confirm_fallback_hint">Catatan: %1$s</string>
+    <string name="dialog_confirm_no_root_warning">Peringatan: Perangkat saat ini tidak terdeteksi root. Eksekusi kemungkinan akan gagal.</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_execute">Eksekusi</string>
+    <string name="btn_reset">Reset</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_section_preview">Pratinjau Langsung</string>
+    <string name="settings_section_background">Latar Belakang</string>
+    <string name="settings_section_theme">Warna Tema &amp; Transparansi</string>
+    <string name="settings_section_visibility">Visibilitas Menu Daya</string>
+    <string name="settings_section_behavior">Keamanan &amp; Tampilan</string>
+    <string name="settings_section_diagnostics">Diagnostik Perangkat &amp; Root</string>
+
+    <string name="settings_pick_gallery">Pilih Gambar Galeri</string>
+    <string name="settings_remove_custom_bg">Hapus Kustom</string>
+    <string name="settings_bg_dim_label">Kegelapan Latar (Overlay)</string>
+    <string name="settings_base_theme_label">Warna Dasar Tema</string>
+    <string name="settings_accent_color_label">Warna Aksen</string>
+    <string name="settings_card_opacity_label">Opasitas Kartu (Transparansi)</string>
+    <string name="settings_show_all">Tampilkan Semua</string>
+    <string name="settings_minimal_mode">Mode Minimal</string>
+    <string name="settings_confirm_toggle_title">Konfirmasi Sebelum Eksekusi</string>
+    <string name="settings_confirm_toggle_desc">Tampilkan dialog konfirmasi agar tidak tertekan tidak sengaja</string>
+    <string name="settings_command_toggle_title">Tampilkan Perintah Root</string>
+    <string name="settings_command_toggle_desc">Tampilkan kode su -c pada setiap kartu menu daya</string>
+    <string name="settings_clock_toggle_title">Tampilkan Jam &amp; Info STB</string>
+    <string name="settings_clock_toggle_desc">Tampilkan jam digital dan nama perangkat di header</string>
+    <string name="settings_reset_title">Reset ke Default</string>
+    <string name="settings_reset_desc">Kembalikan tema, transparansi, gambar latar, dan seluruh menu</string>
+    <string name="settings_reset_dialog_title">Reset Pengaturan?</string>
+    <string name="settings_reset_dialog_body">Semua kustomisasi tema, gambar latar kustom, dan daftar menu tersembunyi akan dikembalikan ke awal.</string>
+
+    <!-- Background Preset Names -->
+    <string name="bg_preset_none">Gradasi Tema</string>
+    <string name="bg_preset_cyber">Cyber Waves</string>
+    <string name="bg_preset_aurora">Midnight Aurora</string>
+    <string name="bg_preset_ember">Ember Prism</string>
+    <string name="bg_preset_nebula">Nebula Slate</string>
+    <string name="bg_preset_custom">Gambar Kustom</string>
+
+    <!-- Base Theme Names -->
+    <string name="theme_obsidian">Obsidian</string>
+    <string name="theme_midnight">Midnight</string>
+    <string name="theme_graphite">Grafit</string>
+    <string name="theme_amoled">AMOLED</string>
+
+    <!-- Accent Names -->
+    <string name="accent_cyan">Cyan</string>
+    <string name="accent_emerald">Zamrud</string>
+    <string name="accent_amber">Amber</string>
+    <string name="accent_crimson">Merah</string>
+    <string name="accent_violet">Ungu</string>
+    <string name="accent_glacier">Biru</string>
+
+    <!-- Execution Feedback -->
+    <string name="msg_executing">Menjalankan: %1$s</string>
+    <string name="msg_command_success">Perintah %1$s dikirim (kode 0).</string>
+    <string name="msg_command_failed">Gagal menjalankan %1$s: %2$s</string>
+    <string name="msg_bg_saved">Gambar latar kustom berhasil diterapkan.</string>
+    <string name="msg_bg_error">Gagal memuat gambar yang dipilih.</string>
+    <string name="msg_bg_removed">Gambar latar kustom dihapus.</string>
+    <string name="msg_reset_done">Pengaturan dikembalikan ke default.</string>
+    <string name="msg_root_checked">Status root diperbarui: %1$s</string>
+</resources>
